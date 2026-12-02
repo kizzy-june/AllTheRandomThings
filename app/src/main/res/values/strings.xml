@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">AllTheRandomThings</string>
+    <string name="config_title">Config</string>
+    <string name="yes_option_hint">Yes answer</string>
+    <string name="no_option_hint">No answer</string>
+    <string name="default_yes">Yes</string>
+    <string name="default_no">No</string>
+    <string name="apply">Apply</string>
+    <string name="cancel">Cancel</string>
+    <string name="config_values_required">Enter both answers before applying</string>
+    <string name="dark_mode_enable">Enable dark mode</string>
+    <string name="dark_mode_disable">Disable dark mode</string>
+    <string name="generate_bool">Generate new bool</string>
+    <string name="generate_long">Generate new number</string>
+    <string name="result_label">Result:</string>
+    <string name="new_boolean_generated">New boolean generated</string>
+    <string name="new_long_generated">New long generated</string>
+    <string name="crash_dialog_title">Something went wrong</string>
+    <string name="exit">Exit</string>
+    <string name="numrange_min">Min number</string>
+    <string name="numrange_max">Max number</string>
+    <string name="ask_if_range">Do you wish to generate a number between a specific range? </string>
+    <string name="numrange_title">Number range</string>
+    <string name="numrange_invalid">Enter valid whole numbers.</string>
+    <string name="numrange_invalid_order">Minimum must not exceed maximum.</string>
+</resources>
